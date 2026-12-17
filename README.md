@@ -4,11 +4,11 @@
 
 **Should you buy this small business, and at what price?** An Excel / Google Sheets model for people buying a small business, typically with an SBA-style loan and seller financing. It turns the seller's financials into normalized earnings, a valuation range, the maximum price the cash flow can support, lender coverage checks and a 10-year return on your cash.
 
-**[View on Etsy](https://www.etsy.com/listing/4602388755/business-acquisition-analyzer-buy-a)** · **[Download the free demo](demo/Business_Acquisition_Analyzer_FREE_DEMO.xlsx?raw=1)** · Part of [LaneLedger Co.](https://github.com/EkremHakanSevil/laneledger-spreadsheet-tools)
+**[Download the free demo](demo/Business_Acquisition_Analyzer_FREE_DEMO.xlsx?raw=1)** · Part of [LaneLedger Co.](https://github.com/EkremHakanSevil/laneledger-spreadsheet-tools)
 
 ![Business Acquisition Deal Analyzer](screenshots/01_hero.jpg)
 
-🎬 **[Watch the 13-second product video](video/product_video.mp4)**
+🎬 **[Watch the 13-second video](video/product_video.mp4)**
 
 ## The problem
 
@@ -37,21 +37,21 @@ Buying an existing business is one of the biggest financial decisions a person m
 
 ## 🎁 Free demo
 
-[`Business_Acquisition_Analyzer_FREE_DEMO.xlsx`](demo/Business_Acquisition_Analyzer_FREE_DEMO.xlsx?raw=1) includes Deal Inputs, SDE Normalization and Valuation, including the maximum supportable price. The full version adds Financing, Offer Scenarios, the 10-Year Projection, the Deal Summary and the Due Diligence checklist.
+[`Business_Acquisition_Analyzer_FREE_DEMO.xlsx`](demo/Business_Acquisition_Analyzer_FREE_DEMO.xlsx?raw=1) includes Deal Inputs, SDE Normalization and Valuation, including the maximum supportable price. The full workbook adds Financing, Offer Scenarios, the 10-Year Projection, the Deal Summary and the Due Diligence checklist.
 
 ## How it was built
 
 | Area | Details |
 |---|---|
-| Research | Pain-point and competition research: small business ownership transfer wave, few serious acquisition tools on Etsy, high willingness to pay for finance models |
+| Research | Pain-point and competition research: a wave of small business ownership transfers, and few accessible tools for analyzing an acquisition |
 | Modelling | Loan math with `PMT` / `PV`, closed-form maximum price from target DSCR, seller note standby schedule, `IRR` on equity cash flows |
 | Generation | Python + `openpyxl`: the workbook is generated from code with styling, dropdown validation, conditional pass / warn / fail flags, charts and print setup |
 | Testing | Headless LibreOffice recalculation (zero formula errors) plus hand-checked loan payment, fees, DSCR, maximum price and scenario cases |
-| Images | HTML/CSS templates rendered to 2000×1500 listing images with Playwright |
+| Images | HTML/CSS templates rendered to 2000×1500 images with Playwright |
 
-**AI-assisted:** Built in collaboration with Anthropic's Claude. I chose the problem and positioning, reviewed and tested the model and run the Etsy listing; Claude helped with research, modelling, code generation, design and copywriting.
+**AI-assisted:** Built in collaboration with Anthropic's Claude. I chose the problem and positioning, and reviewed and tested the model; Claude helped with research, modelling, code generation, design and copywriting.
 
 > This is an analysis tool, not financial, legal, tax or lending advice. Lender requirements, SBA rules, fees and rates vary and change.
 
 ---
-*Screenshots, documentation and a free demo only. The full workbook is sold on Etsy.*
+*This repository contains documentation, screenshots and a working demo. The full workbook is not included.*
